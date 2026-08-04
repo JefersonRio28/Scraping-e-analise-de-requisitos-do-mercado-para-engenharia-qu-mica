@@ -1,0 +1,16 @@
+# Web Scraping & HTTP Requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# Processamento de Dados & Regex
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Processamento de Linguagem Natural (PLN/NLP)
+nltk>=3.8.1
+spacy>=3.7.0
+
+# Data Viz / Gráficos para o LinkedIn
+matplotlib>=3.8.0
+seaborn>=0.13.0
